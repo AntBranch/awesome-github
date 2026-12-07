@@ -266,6 +266,7 @@
  * [github-integration-plugin](https://github.com/KostyaSha/github-integration-plugin) - Jenkins的GitHub集成插件
  * [OctoLinker](https://github.com/OctoLinker/OctoLinker) - 浏览器插件，作用主要是可以跳转到导入的库代码中
  * [octohint](https://github.com/pd4d10/octohint) - 可以帮助阅读代码时候，搜索定位同个变量出现的位置
+ * [emojery](https://github.com/khasky/emojery) - 浏览器扩展，在 GitHub 仓库的 Star 按钮旁添加 600+ 个 emoji 表情回应（其他网站的点赞按钮旁也可以），计数公开，任何人都可以复核
 
 #### 命令行
  * [hub](https://github.com/github/hub) - github官方出品的命令行工具，让你更好地使用github
