@@ -289,6 +289,7 @@
  * [gitsome](https://github.com/donnemartin/gitsome) - Git/GitHub命令行工具
  * [maintainer](https://github.com/gaocegege/maintainer) - 让你的 GitHub repo 对开发者更加友好的命令行工具
  * [github-discover-cli](https://github.com/coderyi/github-discover-cli) - 帮助你发现 GitHub 上热门开源仓库和话题的命令行工具
+ * [GitScope](https://github.com/Feynman-13/gitscope) - 零依赖命令行工具，把任意 Git 仓库转换为可离线打开的交互式 HTML 地图，并生成可分享的 SVG 海报
 
 #### Git平台与工具
  * [git](https://github.com/git/git) - git源码
