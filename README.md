@@ -289,6 +289,7 @@
  * [gitsome](https://github.com/donnemartin/gitsome) - Git/GitHub命令行工具
  * [maintainer](https://github.com/gaocegege/maintainer) - 让你的 GitHub repo 对开发者更加友好的命令行工具
  * [github-discover-cli](https://github.com/coderyi/github-discover-cli) - 帮助你发现 GitHub 上热门开源仓库和话题的命令行工具
+- [RepoDoctor](https://github.com/MOULAYID/repodoctor) - 仓库健康检查命令行工具：23 项检查（README、CI、安全、依赖更新等），给出 0-100 健康评分和修复建议，零依赖
 
 #### Git平台与工具
  * [git](https://github.com/git/git) - git源码
