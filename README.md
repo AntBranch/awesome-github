@@ -318,6 +318,7 @@
  * [gitfiti](https://github.com/gelstudios/gitfiti) - 滥用github提交历史
  * [Github-profile-name-writer](https://github.com/ironmaniiith/Github-profile-name-writer) - 把github提交历史变成你的名字
  * [github-contributions](https://github.com/IonicaBizau/github-contributions) - 可以让你的 github 提交日历排出有趣的图案
+ * [Git by Rail](https://github.com/kkm6744/git-by-rail) - 把 GitHub 贡献日历或本地 Git 提交日期画成像素列车，每节车厢显示一周的活跃度，支持导出动态 SVG 和用 GitHub Actions 每日更新。
  * [github-corners](https://github.com/tholman/github-corners) - 显示 "Fork me on GitHub" 
  * [GitHub-jQuery-Repo-Widget](https://github.com/JoelSutherland/GitHub-jQuery-Repo-Widget) - 一个GitHub风格的挂件，方便在页面中展示GitHub项目
  * [GitHub Archive](https://github.com/igrigorik/githubarchive.org) - GitHub Archive 是一个记录GitHub时间线的项目
