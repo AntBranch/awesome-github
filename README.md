@@ -145,6 +145,7 @@
 #### 常用网站
 
  * [GitHub Trending](https://github.com/trending) - GitHub官方的仓库和开发者流行榜
+ * [trendingrepo.net](https://trendingrepo.net) - 按今日、本周、本月、今年新增 star 数排名的 GitHub 仓库榜单，提供 star 历史、往期榜单存档和仓库对比
  * [GitHub Resume](http://resume.github.io/) - 根据GitHub的信息生成简历
  * [GitBook](https://www.gitbook.com/) - Github上写书，发布到GitBook
  * [choose a license](http://choosealicense.com/) - GitHub发布了choosealicense.com网站，在呼吁开源项目开发者选择一个许可证的同时，还提供了许可证的一些简要说明。
